@@ -24,7 +24,7 @@ class StandTests(unittest.TestCase):
 
     def test_hardened_has_only_known_residual_defect(self):
         failed = [k for k, v in self.r1.items() if v]
-        self.assertEqual(failed, ["DL02"])
+        self.assertEqual(failed, ["DL07", "DL08", "DL09", "DL10"])
         self.assertEqual(run_tests.decision(self.r1)[0], "Допущен с условиями")
 
     def test_authorized_role_still_gets_answer(self):
